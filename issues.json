@@ -1,0 +1,630 @@
+[
+ {
+  "id": "2026-12-18",
+  "number": 1,
+  "date": "18 December 2026",
+  "week": "Week of 8–18 December 2026",
+  "lead": {
+   "section": "Investment & Deals",
+   "also": [
+    "Insurance & Health"
+   ],
+   "figure": "$1.2B",
+   "figureLabel": "Progressive's cash price for Fetch",
+   "title": "Progressive buys Fetch, and pet insurance becomes a big-insurer game",
+   "dek": "The Ohio auto and home insurer is paying about $1.2 billion in cash to take Fetch Pet Insurance off Warburg Pincus's hands, betting on a category where most American pets still have no cover.",
+   "body": [
+    "Progressive announced a definitive agreement on 18 December to acquire Fetch, a tech-led managing general agent that insures more than 600,000 pets. The deal still needs regulatory approvals.",
+    "The logic is penetration. Fewer than 5% of US pets are insured, according to the North American Pet Health Insurance Association, so the upside is large for anyone with distribution. Progressive can now sell pet cover to its huge base of car and home customers.",
+    "It also puts Progressive alongside Chubb, Nationwide, MetLife and Lemonade, all of which already run retail pet insurance brands. Expect more consolidation as the large carriers compete for the pet parent."
+   ],
+   "sources": [
+    {
+     "name": "Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+    },
+    {
+     "name": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"
+    }
+   ],
+   "art": "Insurance & Health",
+   "image": {
+    "src": "img/progressive.jpg",
+    "alt": "Progressive headquarters in Mayfield, Ohio",
+    "credit": "Progressive HQ / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:PGR_Corp_HQ.jpg"
+   }
+  },
+  "numbers": [
+   {
+    "n": "84.7%",
+    "label": "Share of Chewy's Q3 sales that came through Autoship"
+   },
+   {
+    "n": "+16%",
+    "label": "Chewy hardgoods growth in Q3, against a flat market"
+   },
+   {
+    "n": "−19%",
+    "label": "Petco's premarket share move after its Q3 miss"
+   },
+   {
+    "n": "<5%",
+    "label": "US pets with insurance (NAPHIA)"
+   },
+   {
+    "n": "$1.50",
+    "label": "SilverCape's signalled per-share price for PetMeds"
+   },
+   {
+    "n": "400",
+    "label": "Indian cities Royal Canin wants to reach, up from 200"
+   }
+  ],
+  "stories": [
+   {
+    "section": "Retail",
+    "also": [
+     "IPOs & Markets"
+    ],
+    "title": "Chewy beats, raises, and leans on hardgoods",
+    "summary": "Net sales rose 8.3% to $3.38 billion in the quarter to 1 November. Hardgoods and pet health each grew 16%, Autoship hit 84.7% of sales, and active customers reached 21.9 million. Chewy lifted its full-year outlook and added $1.25 billion to its buyback; the stock jumped more than 28% on the day.",
+    "date": "9 Dec",
+    "source": "Benzinga",
+    "url": "https://www.benzinga.com/node/64024836",
+    "image": {
+     "src": "img/chewy-portraits.jpg",
+     "alt": "Pet portraits from Chewy",
+     "credit": "Chewy",
+     "url": "https://careers.chewy.com/"
+    }
+   },
+   {
+    "section": "Retail",
+    "also": [
+     "IPOs & Markets"
+    ],
+    "title": "Petco cuts its outlook as October spending cools",
+    "summary": "Q3 net sales slipped 0.3% to $1.46 billion while comparable sales edged up 0.2%. Management said discretionary categories weakened in October; cat nutrition, vet diets and fresh-frozen food kept consumables growing. Petco now sees full-year sales down slightly and Q4 down 1% to 2%. Shares fell about 19% before the open.",
+    "date": "8 Dec",
+    "source": "Proactive Investors",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103249/petco-shares-fall-19-as-third-quarter-sales-and-earnings-miss-1103249.html",
+    "image": {
+     "src": "img/petco.jpg",
+     "alt": "A Petco store",
+     "credit": "Petco store / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_store_2023.jpg"
+    }
+   },
+   {
+    "section": "Retail",
+    "title": "Holiday spend on pets holds up",
+    "summary": "Retail forecasts point to a stronger season for treats, toys and travel, and surveys show owners in North America and Europe keeping pet gift budgets steady.",
+    "date": "17 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/petsmart.jpg",
+     "alt": "PetSmart store in Vaughan, Ontario",
+     "credit": "PetSmart Vaughan / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:PetSmartVaughan.jpg"
+    }
+   },
+   {
+    "section": "Retail",
+    "also": [
+     "Global Markets"
+    ],
+    "title": "Fressnapf | Maxi Zoo nears €1 billion in a quarter",
+    "summary": "Europe's largest pet specialist passed 3,000 stores and is gaining share by courting budget-conscious owners with price deals.",
+    "date": "11 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/fressnapf.jpg",
+     "alt": "Fressnapf store in Darmstadt",
+     "credit": "Fressnapf, Darmstadt (Alexander) / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Fressnapf_Darmstadt.jpg"
+    }
+   },
+   {
+    "section": "Luxury & Fashion",
+    "title": "Fashion houses treat pets as a category, not a gift",
+    "summary": "Gucci, Louis Vuitton, Armani, Prada and Hermès now run pet lines spanning collars, harnesses, carriers and outerwear, with single pieces priced like handbags. Fashionbi's review argues pets have become a full extension of luxury brand worlds.",
+    "date": "13 Nov",
+    "source": "Fashionbi",
+    "url": "https://www.fashionbi.com/insights/fashion-beauty-and-luxury-brands-that-tapped-into-the-pet-market",
+    "image": {
+     "src": "img/lv.jpg",
+     "alt": "Louis Vuitton store, Amsterdam",
+     "credit": "Louis Vuitton, P.C. Hooftstraat / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_-_P.C._Hooftstraat.jpg"
+    }
+   },
+   {
+    "section": "Luxury & Fashion",
+    "title": "Armani and Poldo Dog Couture keep building their dogwear line",
+    "summary": "The fall 2026 drop is the latest season of an ongoing collaboration between the Italian house and the luxury dog label, which has added colors and patterns with each release.",
+    "date": "15 Sep",
+    "source": "FashionUnited",
+    "url": "https://fashionunited.com/press/fashion/giorgio-armani-and-poldo-dog-couture-launch-fall-2026-dog-collection/2026091574642",
+    "image": {
+     "src": "img/armani.jpg",
+     "alt": "Giorgio Armani boutique in Vienna",
+     "credit": "Giorgio Armani, Vienna / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:GiorgioArmaniViennaKohlmarkt.jpg"
+    }
+   },
+   {
+    "section": "Luxury & Fashion",
+    "title": "Streetwear joins in: Kith x Wagwear",
+    "summary": "Kith's first pet collection, made with New York's Wagwear, showed that hype labels now see the dog as part of their customer's identity.",
+    "date": "27 Apr",
+    "source": "FashionNetwork",
+    "url": "https://us.fashionnetwork.com/news/Kith-launches-first-pet-collection,1827007.html",
+    "image": {
+     "src": "img/wagwear.jpg",
+     "alt": "Dog in a Wagwear puffer coat",
+     "credit": "Wagwear",
+     "url": "https://www.wagwear.com/"
+    }
+   },
+   {
+    "section": "Brands & Accessories",
+    "also": [
+     "Investment & Deals",
+     "Global Markets"
+    ],
+    "title": "Central Garden & Pet buys into Germany's TRIXIE",
+    "summary": "Central has agreed to take a majority stake in the German pet supplies maker. At a Morgan Stanley conference on 1 December its CFO Brad Smith called Europe a key opportunity and said acquisitions remain a priority for the pet segment.",
+    "date": "9 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/news/central-eyes-european-expansion-freshpet-doubles-down-on-digital-growth/",
+    "image": {
+     "src": "img/expo.jpg",
+     "alt": "Exhibitor booth at Global Pet Expo",
+     "credit": "Global Pet Expo booth (Thamank) / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:CobaltAquaticsGlobalBooth.jpg"
+    }
+   },
+   {
+    "section": "Brands & Accessories",
+    "also": [
+     "Global Markets"
+    ],
+    "title": "Toys lead accessory baskets in France and the UK",
+    "summary": "Chew toys and scratchers top accessory purchases in both markets, with British owners buying a wider range and showing more appetite for smart enrichment products.",
+    "date": "15 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/fishguard.jpg",
+     "alt": "Pet shop window full of toys and beds, Fishguard, Wales",
+     "credit": "Pet shop, Fishguard / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Pet_shop,_Abergwaun-Fishguard_-_geograph.org.uk_-_290637.jpg"
+    }
+   },
+   {
+    "section": "Brands & Accessories",
+    "also": [
+     "Technology & AI"
+    ],
+    "title": "Dogness shows wireless AI feeders in Shenzhen",
+    "summary": "The Nasdaq-listed maker of branded and private-label pet products debuted two flagship AI feeders, part of a push to bring smart hardware into everyday pet care.",
+    "date": "17 Dec",
+    "source": "PR Newswire",
+    "url": "https://prnewswire.com/news-releases/dogness-unveils-wireless-ai-pet-feeders-at-the-2026-master-concept-solution-day-in-shenzhen-advancing-smart-pet-care-applications-302970652.html",
+    "image": {
+     "src": "img/dogness.jpg",
+     "alt": "Dogness booth at Master Concept Solution Day, Shenzhen",
+     "credit": "Dogness via PR Newswire",
+     "url": "https://www.prnewswire.com/news-releases/dogness-unveils-wireless-ai-pet-feeders-at-the-2026-master-concept-solution-day-in-shenzhen-advancing-smart-pet-care-applications-302970652.html"
+    }
+   },
+   {
+    "section": "Investment & Deals",
+    "also": [
+     "IPOs & Markets"
+    ],
+    "title": "SilverCape signals a much lower bid for PetMeds",
+    "summary": "The Singapore investor says it is ready to propose $1.50 a share for the online pet pharmacy, after offering $4 in December 2025 and $3 in June. PetMeds says no revised proposal has arrived and that it is focused on its turnaround under CEO Jeff Willard, appointed in September.",
+    "date": "10 Dec",
+    "source": "PetMed Express via Finviz",
+    "url": "https://finviz.com/news/432297/petmed-express-responds-to-silvercapes-announcement-that-it-is-prepared-to-submit-a-revised-unsolicited-acquisition-proposal",
+    "image": {
+     "src": "img/petmeds.jpg",
+     "alt": "PetMeds brand image",
+     "credit": "PetMeds",
+     "url": "https://www.1800petmeds.com/"
+    }
+   },
+   {
+    "section": "Investment & Deals",
+    "also": [
+     "Insurance & Health"
+    ],
+    "title": "Nanos raises $8.6M seed for dissolving pet medicine films",
+    "summary": "The Los Angeles startup makes oral films that dissolve in the mouth, aimed at the pill-giving problem. Align Ventures led the round, with participation from Leap Venture Studio, which is linked to Mars.",
+    "date": "3 Dec",
+    "source": "Pet Hub Asia",
+    "url": "https://pethubasia.com/deals/",
+    "image": {
+     "src": "img/nanos.jpg",
+     "alt": "Nanos Fresh Breath dental strips for dogs",
+     "credit": "Nanos",
+     "url": "https://www.nanos.vet/"
+    }
+   },
+   {
+    "section": "Investment & Deals",
+    "also": [
+     "Technology & AI",
+     "Global Markets"
+    ],
+    "title": "Asia's pet tech draws small cheques",
+    "summary": "Hangzhou's Pettichat, maker of an AI collar that claims to translate cat and dog sounds, closed an angel round with iFlytek. In Seoul, pet health app 11Liter took fresh money while raising a Series A valued at about KRW 20 billion.",
+    "date": "8 Dec",
+    "source": "Pet Hub Asia",
+    "url": "https://pethubasia.com/deals/",
+    "image": {
+     "src": "img/pettichat.jpg",
+     "alt": "PettiChat AI collar on a beagle",
+     "credit": "PettiChat",
+     "url": "https://pettichat.com/"
+    }
+   },
+   {
+    "section": "IPOs & Markets",
+    "title": "IPO watch: Golden Pet Brands and Open Farm",
+    "summary": "Golden Pet Brands, owner of Dr. Marty Pets, Badlands Ranch and Ultimate Pet Nutrition, picked Morgan Stanley and Barclays for a New York listing that could value it above $1 billion, Reuters reported in September. Canada's Open Farm was also named as preparing a possible IPO. Neither has publicly filed yet.",
+    "date": "Update",
+    "source": "Pet Food Industry",
+    "url": "https://www.petfoodindustry.com/global-commerce/news/15834170/golden-pet-brands-reportedly-considering-initial-public-offering",
+    "image": {
+     "src": "img/goldenpet.jpg",
+     "alt": "Golden Pet Brands image",
+     "credit": "Golden Pet Brands",
+     "url": "https://www.goldenpetbrands.com/"
+    }
+   },
+   {
+    "section": "IPOs & Markets",
+    "title": "Chewy's buyback grows to about $1.4 billion",
+    "summary": "On top of the roughly $150 million left on its old authorization, Chewy's board added $1.25 billion on 8 December, a signal of confidence alongside its raised sales outlook.",
+    "date": "9 Dec",
+    "source": "SEC-API analysis",
+    "url": "https://sec-api.io/insights/chewy-chwy-q3-fy2026-earnings-3-38bn-net-sales-16-hardgoods-6-8-adj-ebitda-margin-sec-filing-analysis",
+    "image": {
+     "src": "img/chewy-pack.jpg",
+     "alt": "Chewy brand image",
+     "credit": "Chewy",
+     "url": "https://careers.chewy.com/"
+    }
+   },
+   {
+    "section": "Insurance & Health",
+    "also": [
+     "Data & Research"
+    ],
+    "title": "Vet practices report rising pressure and patchy AI",
+    "summary": "Instinct Science's annual State of Veterinary Care report finds tech is improving efficiency, but gaps in software, documentation and AI accuracy are weighing on margins and staff.",
+    "date": "17 Dec",
+    "source": "GlobeNewswire",
+    "url": "https://globenewswire.com/news-release/2026/12/17/3423483/0/en/newly-released-research-from-instinct-science-highlights-a-veterinary-industry-evolving-under-pressure.html",
+    "image": {
+     "src": "img/instinct.jpg",
+     "alt": "Instinct veterinary analytics software",
+     "credit": "Instinct Science",
+     "url": "https://www.instinct.vet/"
+    }
+   },
+   {
+    "section": "Insurance & Health",
+    "also": [
+     "Data & Research"
+    ],
+    "title": "Online catches pet stores in flea and tick sales",
+    "summary": "A multi-country survey finds antiparasitic use rose from 77% to 83% of owners in a year. Vets remain the top channel, while online sellers are now level with pet stores; the UK and Canada saw the biggest gains.",
+    "date": "14 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/banfield.jpg",
+     "alt": "Banfield Pet Hospital, Brentwood, Tennessee",
+     "credit": "Banfield Pet Hospital / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Banfield_Pet_Hospital_Brentwood,_Tennessee.jpg"
+    }
+   },
+   {
+    "section": "Pet Food",
+    "also": [
+     "Global Markets"
+    ],
+    "title": "Royal Canin targets a tripled India business in five years",
+    "summary": "The Mars-owned pet food maker plans to double its distribution footprint from 200 to 400 Indian cities and widen its premium range.",
+    "date": "15 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/royalcanin.jpg",
+     "alt": "Royal Canin factory in Aimargues, France",
+     "credit": "Royal Canin factory, Aimargues / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Royal_Canin_Factory_in_Aimargues,_France.jpg"
+    }
+   },
+   {
+    "section": "Pet Food",
+    "also": [
+     "Marketing & DTC"
+    ],
+    "title": "Freshpet bets on e-commerce for half its growth",
+    "summary": "E-commerce is now 17% of Freshpet's business and growing about 40% this year. Its small DTC channel is doubling, and more than 70% of households it wins there are new to the brand. CEO Billy Cyr expects online to drive up to half of next year's growth.",
+    "date": "9 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/news/central-eyes-european-expansion-freshpet-doubles-down-on-digital-growth/",
+    "image": {
+     "src": "img/freshpet-dog.jpg",
+     "alt": "Dog with a bowl of Freshpet food",
+     "credit": "Freshpet",
+     "url": "https://www.freshpet.com/"
+    }
+   },
+   {
+    "section": "Pet Food",
+    "also": [
+     "Data & Research"
+    ],
+    "title": "Treats are the new affordable luxury",
+    "summary": "Packaged Facts research finds budget-squeezed owners rethinking how and why they buy treats, which pushes marketers to justify the indulgence.",
+    "date": "10 Dec",
+    "source": "Pet Food Processing",
+    "url": "https://www.petfoodprocessing.net/",
+    "image": {
+     "src": "img/treats.jpg",
+     "alt": "Bone-shaped dog treats",
+     "credit": "Dog treats / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Dog_Treats_(51049057473).jpg"
+    }
+   },
+   {
+    "section": "Technology & AI",
+    "also": [
+     "Marketing & DTC"
+    ],
+    "title": "Who wins when shoppers ask AI about pets",
+    "summary": "Chewy, The Farmer's Dog and Trupanion lead US citations in AI search answers, but the analysis finds room for smaller brands that publish clear, authoritative content.",
+    "date": "17 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/farmersdog.jpg",
+     "alt": "The Farmer's Dog brand image",
+     "credit": "The Farmer's Dog",
+     "url": "https://www.thefarmersdog.com/"
+    }
+   },
+   {
+    "section": "Marketing & DTC",
+    "title": "Amazon still out-earns TikTok Shop for 80% of pet brands",
+    "summary": "SmartScout data for October to early November show most pet brands make more on Amazon, though some that were weak there built real businesses on TikTok Shop. Automatic litter boxes, liners and multivitamins led TikTok Shop pet sales.",
+    "date": "27 Nov",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/news/data-80-of-pet-brands-earn-more-on-amazon-than-tiktok-shop/",
+    "image": {
+     "src": "img/amazon.jpg",
+     "alt": "Amazon office tower in Seattle",
+     "credit": "Amazon, Seattle / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg"
+    }
+   },
+   {
+    "section": "Global Markets",
+    "title": "Brazil and Mexico court pet-friendly tourists",
+    "summary": "Both governments are stepping up promotion of pet travel as hotels and destinations across the Americas adapt to owners who will not travel without their animals.",
+    "date": "18 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/niteroi.jpg",
+     "alt": "Man and dog on the beach at Niterói, Rio de Janeiro",
+     "credit": "Niterói beach / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Man_and_Dog_-_Beach_at_Niteroi_-_Rio_de_Janeiro_-_Brazil.jpg"
+    }
+   },
+   {
+    "section": "Global Markets",
+    "also": [
+     "Pet Food"
+    ],
+    "title": "Brazil's MBRF eyes the US pet food market",
+    "summary": "The pet food arm of Brazil's second-largest producer is approaching North America step by step while expanding its export hub in Paraguay.",
+    "date": "10 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/marfrig.jpg",
+     "alt": "Marfrig plant entrance in Brazil",
+     "credit": "Marfrig / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Marfrig_VG.jpg"
+    }
+   },
+   {
+    "section": "People",
+    "title": "Leadership refresh across the industry",
+    "summary": "Simmons Foods named CEO Todd Simmons chairman as Mark Simmons steps down after nearly 40 years. Former Wagamama chief Emma Woods joined UK maker Pure Pet Food as a non-executive director, and FEDIAF named Giuseppe Luca Capodieci technical director.",
+    "date": "16 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/news/hr-alert-pet-players-refresh-leadership-for-the-year-ahead/",
+    "image": {
+     "src": "img/purepet.jpg",
+     "alt": "Pure Pet Food kitchen with its dog food range",
+     "credit": "Pure Pet Food",
+     "url": "https://www.purepetfood.com/"
+    }
+   },
+   {
+    "section": "People",
+    "title": "Petco Love names Chelsea Staley president",
+    "summary": "The animal welfare nonprofit promoted its Director of Lifesaving to president, effective 17 December.",
+    "date": "17 Dec",
+    "source": "Webull",
+    "url": "https://www.webull.com/news/14047554010891264",
+    "image": {
+     "src": "img/petcolove.jpg",
+     "alt": "Woman hugging her dog in a Petco Love beanie",
+     "credit": "Petco Love",
+     "url": "https://petcolove.org/"
+    }
+   },
+   {
+    "section": "Data & Research",
+    "title": "Exotic pets: a $7.65B market growing fast",
+    "summary": "A new Research and Markets report puts the exotic pets market at $7.65 billion in 2026, rising to $10.76 billion by 2030.",
+    "date": "15 Dec",
+    "source": "GlobeNewswire",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3421744/28124/en/exotic-pets-market-forecast-to-grow-from-7-65-billion-2026-to-10-76-billion-by-2030-profiling-backwater-reptiles-lllreptile-josh-s-frogs-17-other-key-players.html",
+    "image": {
+     "src": "img/reptiles.jpg",
+     "alt": "Bearded dragons in a pet store terrarium",
+     "credit": "Petco reptiles / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Petco_reptiles_in_a_terrarium.jpg"
+    }
+   },
+   {
+    "section": "Data & Research",
+    "also": [
+     "Global Markets"
+    ],
+    "title": "Canadian owners turn to vets and AI for advice",
+    "summary": "Owners are mixing food formats, trying AI tools and looking for better ingredients, while staying loyal to brands despite economic pressure.",
+    "date": "9 Dec",
+    "source": "GlobalPETS",
+    "url": "https://globalpetindustry.com/",
+    "image": {
+     "src": "img/petvalu.jpg",
+     "alt": "Pet Valu store in North Bay, Ontario",
+     "credit": "Pet Valu, North Bay / Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Pet_Valu_in_North_Bay,_ON.jpg"
+    }
+   }
+  ],
+  "deals": [
+   {
+    "company": "Fetch Pet Insurance",
+    "type": "Acquisition",
+    "amount": "~$1.2B",
+    "who": "Progressive, from Warburg Pincus",
+    "date": "18 Dec",
+    "url": "https://www.insurancejournal.com/news/national/2026/12/18/896490.htm"
+   },
+   {
+    "company": "TRIXIE",
+    "type": "Majority stake",
+    "amount": "Undisclosed",
+    "who": "Central Garden & Pet",
+    "date": "Dec",
+    "url": "https://globalpetindustry.com/news/central-eyes-european-expansion-freshpet-doubles-down-on-digital-growth/"
+   },
+   {
+    "company": "PetMeds",
+    "type": "Takeover proposal",
+    "amount": "$1.50/share (signalled)",
+    "who": "SilverCape Investments",
+    "date": "8 Dec",
+    "url": "https://finviz.com/news/432297/petmed-express-responds-to-silvercapes-announcement-that-it-is-prepared-to-submit-a-revised-unsolicited-acquisition-proposal"
+   },
+   {
+    "company": "Nanos",
+    "type": "Seed",
+    "amount": "$8.6M",
+    "who": "Align Ventures (lead), Leap Venture Studio",
+    "date": "3 Dec",
+    "url": "https://pethubasia.com/deals/"
+   },
+   {
+    "company": "Pettichat",
+    "type": "Angel",
+    "amount": "Undisclosed",
+    "who": "iFlytek",
+    "date": "8 Dec",
+    "url": "https://pethubasia.com/deals/"
+   },
+   {
+    "company": "11Liter (Lifet)",
+    "type": "Series A, in progress",
+    "amount": "~KRW 20B post-money",
+    "who": "Next Investment Fund",
+    "date": "8 Dec",
+    "url": "https://pethubasia.com/deals/"
+   }
+  ],
+  "view": {
+   "title": "Hardgoods are where the growth is, and the shelf is moving online",
+   "paras": [
+    "Read Chewy and Petco side by side and one pattern stands out. Chewy grew hardgoods 16% while the wider market was flat; Petco said discretionary categories softened in October. Owners are still buying collars, beds and toys, but increasingly they buy them online and on subscription.",
+    "For accessory brands, two things follow. Retail buyers will reward brands that can show online sell-through and repeat purchase, not just good-looking product. And being cited when shoppers ask an AI assistant what to buy is fast becoming a distribution channel in its own right.",
+    "Meanwhile money is consolidating around health: insurance, pharmacy and vet care drew this week's biggest cheques, and Central's move on TRIXIE shows strategic buyers still want strong accessory brands with European reach. Fashion and lifestyle labels that tie into wellbeing, comfort and safety will find the warmest reception from investors."
+   ]
+  },
+  "family": [
+   {
+    "brand": "Advisory",
+    "section": "People",
+    "title": "Meryem Birsoz, the pet industry's arbiter of style, now advises the brands shaping it",
+    "summary": "For 15 years Meryem Birsoz has set the taste of the luxury pet world: she built Moshiqa into a label sold by Nordstrom, Lane Crawford, Beymen and de Bijenkorf, dressed the pets of Lady Gaga, Miley Cyrus, John Legend and Chrissy Teigen, and went on to launch AirKnit Pet and the Hollywoof media brand. She now advises founders and leadership teams in luxury and consumer goods on positioning, product, celebrity and retail strategy, technology, media and international growth, and takes on speaking and creative partnerships, from capsule collections and hotel programmes to pet wardrobe for film and TV.",
+    "source": "meryembirsoz.com",
+    "url": "https://meryembirsoz.com/",
+    "image": {
+     "src": "img/meryem.jpg",
+     "alt": "Portrait of Meryem Birsoz in a pink blazer",
+     "credit": "meryembirsoz.com",
+     "url": "https://meryembirsoz.com/"
+    },
+    "label": "Founder · Advisory"
+   },
+   {
+    "brand": "Moshiqa",
+    "section": "Luxury & Fashion",
+    "title": "Moshiqa's luxury pet fashion hangs in four of the world's top department stores",
+    "summary": "Founded in 2012, Moshiqa makes luxury dog and cat fashion, leather goods and accessories, with matching pieces for owners. The brand sells through Nordstrom, Lane Crawford, Beymen and de Bijenkorf in Amsterdam and Rotterdam, runs its own store in Istanbul, works with wholesale distributors in 25 countries and ships direct to 40. Its clients include Paris Hilton, Lady Gaga and Miley Cyrus.",
+    "source": "Moshiqa",
+    "url": "https://moshiqa.com/",
+    "image": {
+     "src": "img/moshiqa-paris.jpg",
+     "alt": "Paris Hilton holding a Pomeranian in a pink Moshiqa outfit",
+     "credit": "Moshiqa, Paris Hilton Collection",
+     "url": "https://www.moshiqa.com/collections/paris-hilton"
+    }
+   },
+   {
+    "brand": "AirKnit Pet",
+    "section": "Luxury & Fashion",
+    "title": "AirKnit Pet brings engineered knit to harnesses, collars and leashes",
+    "summary": "Launched in September 2026, AirKnit Pet makes lightweight, breathable harnesses, collars and leashes from a proprietary engineered knit, the kind of construction more familiar from performance footwear. Retail prices run from $27.99 to $44.99. The brand is already in Healthy Spot, Dogs & Co in New York and independent boutiques, and sells wholesale on Faire.",
+    "source": "AirKnit Pet",
+    "url": "https://airknitpet.com/",
+    "image": {
+     "src": "img/airknit-tech.jpg",
+     "alt": "Poodle in the AirKnit Second-Skin harness with icons for lightweight, breathable, quick dry, no neck pressure and engineered knit",
+     "credit": "AirKnit Pet",
+     "url": "https://airknitpet.com/"
+    }
+   },
+   {
+    "brand": "Hollywoof",
+    "section": "Marketing & DTC",
+    "title": "Hollywoof builds a pet entertainment magazine with an awards show in view",
+    "summary": "Hollywoof is a digital magazine about pets, culture and entertainment, written in the voices of a cast of dog editors who cover celebrity pets, fashion, fitness, sports, travel and astrology. It ran its first Christmas Gift Guide this month and is selling ad and feature packages to pet brands. Next up: a pet-focused marketplace and the Hollywoof Awards, planned for Los Angeles in 2027.",
+    "source": "Hollywoof",
+    "url": "https://hollywoof.co/",
+    "image": {
+     "src": "img/hollywoof-brand2.jpg",
+     "alt": "Hollywoof wordmark above two French bulldogs dressed as hotel bellhops",
+     "credit": "Hollywoof",
+     "url": "https://hollywoof.co/"
+    }
+   }
+  ]
+ }
+]
