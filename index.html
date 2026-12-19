@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Business of Pet</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="The weekly briefing on the money, brands and people shaping the global pet industry: retail, luxury, deals, IPOs, insurance, pet food, technology and more.">
 <meta name="claude:search" content="A weekly news site covering the business of the global pet industry, in the spirit of a trade publication like Business of Fashion. Readers browse a lead story, the week in numbers, stories by topic such as retail, luxury, investment, IPOs and pet food, a deals tracker and an editor's analysis, with past issues in an archive. Clean white newspaper layout with black type and a deep green accent.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
@@ -137,7 +139,7 @@ td.amt{font-weight:800;color:var(--g);white-space:nowrap}
 .fam .note{font-size:15px;color:var(--grey);margin:-6px 0 18px;max-width:70ch}
 .fam .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--g);color:#fff;padding:3px 8px;border-radius:3px;margin-bottom:6px}
 </style>
-<section class="stories fam" id="fam-sec" hidden><div class="wrap"><div class="sh"><h2>Founder's brands</h2><small>Partner news</small></div><p class="note">Moshiqa, AirKnit Pet and Hollywoof are owned by the founder of The Business of Pet. These updates are shown separately from our news coverage.</p><div class="sgrid" id="fam"></div></div></section>
+
 
 <section class="deals" id="deals-sec"><div class="wrap"><div class="sh"><h2>Deals tracker</h2><small>Funding, M&amp;A and takeover moves</small></div>
 <table class="stack"><thead><tr><th>Company</th><th>Deal</th><th>Size</th><th>Who</th><th>Date</th></tr></thead><tbody id="deals"></tbody></table></div></section>
@@ -204,6 +206,7 @@ footer p{margin:0 0 6px;max-width:70ch}
 <section class="arch" id="archive"><div class="wrap"><div class="sh"><h2>Past issues</h2><small>A new issue every Friday</small></div><ol id="arch"></ol></div></section>
 <footer><div class="wrap">
 <p><b style="color:var(--ink)">The Business of Pet</b> is published weekly. Every story links to its original source; summaries and analysis are our own.</p>
+<p>The Business of Pet is affiliated with Moshiqa, AirKnit Pet and Hollywoof. Stories about these brands are marked "Affiliated brand".</p>
 </div></footer>
 
 <script>
@@ -211,7 +214,7 @@ footer p{margin:0 0 6px;max-width:70ch}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TOPICS=['Retail','Luxury & Fashion','Brands & Accessories','Investment & Deals','IPOs & Markets','Insurance & Health','Pet Food','Technology & AI','Marketing & DTC','Global Markets','People','Data & Research'];
-const NEWS=[['Latest','top'],['The week in numbers','nums-sec'],['Deals tracker','deals-sec'],['BoP View','view-sec'],['Founder\'s brands','fam-sec'],['Newsletter','newsletter'],['Contact','contact'],['Past issues','archive']];
+const NEWS=[['Latest','top'],['The week in numbers','nums-sec'],['Deals tracker','deals-sec'],['BoP View','view-sec'],['Newsletter','newsletter'],['Contact','contact'],['Past issues','archive']];
 const slug=t=>t.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 let issues=[],cur=null,topic='Latest';
 
@@ -271,7 +274,7 @@ function drawNav(){
 function card(s,i){
   const p=pickPhoto(s);
   const pic=p?photo(p):`<div class="pic${i%2?' alt':''}">${art(s.section)}</div>`;
-  if(s.brand)return `<article>${pic}<span class="ftag">${esc(s.label||"Founder's brand · "+s.brand)}</span><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><div class="src">More: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a></div></article>`;
+  if(s.brand)return `<article>${pic}<span class="ftag">Affiliated brand · ${esc(s.label||s.brand)}</span><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><div class="src">More: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a></div></article>`;
   return `<article>${pic}<div class="kick">${s.lead?'Lead story · ':''}${esc(s.section)} · ${esc(s.date)}</div><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><div class="src">Source: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a></div><div class="tags">${tagsOf(s).filter(t=>t!==topic).map(t=>`<button type="button" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div></article>`;
 }
 function drawBody(){
@@ -279,8 +282,6 @@ function drawBody(){
   const fam=(cur.family||[]).filter(s=>s.section===topic);
   const list=latest?cur.stories:[...pool().filter(s=>tagsOf(s).includes(topic)),...fam];
   for(const id of ['lead-sec','nums-sec','view-sec'])$(id).hidden=!latest;
-  $('fam-sec').hidden=!latest||!(cur.family||[]).length;
-  $('fam').innerHTML=(cur.family||[]).map(s=>`<article>${photo(s.image)}<span class="tag">${esc(s.brand)}</span><h3>${esc(s.title)}</h3><p>${esc(s.summary)}</p><div class="src">More: <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.source)}</a></div></article>`).join('');
   $('thead').hidden=latest;$('storiesHead').hidden=!latest;
   $('deals-sec').hidden=!(cur.deals||[]).length||!(latest||topic==='Investment & Deals'||topic==='IPOs & Markets');
   if(!latest){$('tTitle').textContent=topic;$('tSub').textContent=`${list.length} ${list.length===1?'story':'stories'} in issue ${cur.number} · ${cur.date}`}
